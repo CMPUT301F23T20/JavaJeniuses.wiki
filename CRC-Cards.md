@@ -1,1 +1,1 @@
-This page will be used to link the CRC Cards 
+This page will be used to display the CRC Cards 
