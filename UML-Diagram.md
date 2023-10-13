@@ -1,1 +1,1 @@
-This page will be used to link the UML Diagram
+This page will be used to display the UML Diagram
