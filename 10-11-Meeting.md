@@ -15,8 +15,14 @@ October 11, 2023
 
 **Agenda**
 
+ - How should we assign risk, timeline, and story points to issues?
+   - We assigned values to each issue in backlog representing a user story
  - How will we create our UI Storyboards and CRC Cards?
    - We will use Figma for design
+ - What general structure should our app have?
+   - Discussed general look and feel of app
+ - Should we used fragments or activities?
+   - Discussed pros and cons and asked our team TA
 
 **Previous Tasks**
 
@@ -47,4 +53,4 @@ October 11, 2023
 
 **Other Notes**
 
- - Team will meet on Saturday, October 14, 2023, to review progress on Project Part 2 and finalize deliverables
+ - Team will meet on Saturday, October 14, 2023, at 4:00PM to review progress on Project Part 2 and finalize deliverables
