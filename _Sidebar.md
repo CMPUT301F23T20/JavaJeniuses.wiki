@@ -9,3 +9,6 @@
 > [CRC Cards](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/CRC-Cards)
 
 > [UI Storyboard Visuals](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/UI-Storyboard-Visuals)
+
+**Resources**
+
