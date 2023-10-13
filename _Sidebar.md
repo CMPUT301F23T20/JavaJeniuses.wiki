@@ -11,5 +11,5 @@
 > [CRC Cards](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/CRC-Cards)
 
 
-**Resource Center**
+**Project Resources**
 
