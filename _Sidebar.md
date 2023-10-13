@@ -13,5 +13,5 @@
 
 **Project Resources**
 
-> [Meeting Minutes](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/CRC-Cards)
+> [Meeting Minutes](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Meeting-Minutes)
 
