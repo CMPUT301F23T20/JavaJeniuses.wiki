@@ -9,9 +9,9 @@
 > [CRC Cards](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/CRC-Cards)
 
 
-**[Project Resources](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Project-Resources)**
+**[Project Information](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Project-Information)**
 
-> [Meeting Minutes](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Meeting-Minutes)
+> [Project Resources](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Project-Resources)
 
 > [Meeting Minutes](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Meeting-Minutes)
 
