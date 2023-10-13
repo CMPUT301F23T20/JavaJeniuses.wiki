@@ -1,1 +1,0 @@
-This page will be used to cite outside resources that have been used
