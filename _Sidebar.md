@@ -10,11 +10,8 @@
 **[Project Information](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Project-Information)**
 
  - [Project Resources](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Project-Resources)
-<details open>
-<summary>Meeting Minutes<summary>
-<br>
+ - [Meeting Minutes](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Meeting-Minutes)
    - [October 11](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/10-11-Meeting)
    - [Template](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Meeting-Minutes-Template)
-</details>
 
 
