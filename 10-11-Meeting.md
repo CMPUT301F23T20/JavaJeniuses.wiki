@@ -4,7 +4,7 @@ October 11, 2023
 **Attendance**
 | Member | Attendance |
 | ----------- | ----------- |
-| Isaac Joffe | [x] |
+| Isaac Joffe | - [x] |
 | Tyler Hoekstra | [x] |
 | Tomasz Ayobahan | [x] |
 | Kareem Assaf | [x] |
