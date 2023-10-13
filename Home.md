@@ -1,1 +1,5 @@
-Welcome to the JavaJeniuses wiki!
+Welcome to the JavaJeniuses wiki! This page contains all the information about our project.
+
+Information about our design documentation is available at the [design documentation page](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Design-Documentation). This page contains our [UI storyboards](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/UI-Storyboard-Visuals), our class [UML diagrams](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/UML-Diagram), and our class [CRC cards](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/CRC-Cards).
+
+Information about project management is available at the [project information page](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Project-Information). This page contains our [resources used](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Project-Resources) and our [weekly meeting minutes](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Meeting-Minutes).
