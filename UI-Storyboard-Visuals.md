@@ -1,0 +1,1 @@
+This page is to display the UI and the storyboard sequences
