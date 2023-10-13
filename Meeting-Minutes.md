@@ -1,1 +1,5 @@
 This page contains a record of our weekly meetings. This is done to maintain a record of the user stories planned and completed during each weekly sprint.
+
+**Weekly Meetings**
+
+> [October 11](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/10-11-Meeting)
