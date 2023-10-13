@@ -1,0 +1,1 @@
+This page contains information about project management. This page contains our [resources used](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Project-Resources) and our [weekly meeting minutes](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Meeting-Minutes).
