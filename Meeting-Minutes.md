@@ -1,0 +1,1 @@
+This page contains a record of our weekly meetings. This is done to maintain a record of the user stories planned and completed during each weekly sprint.
