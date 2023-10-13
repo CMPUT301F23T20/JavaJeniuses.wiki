@@ -1,7 +1,9 @@
 **Date**
+
 October 11, 2023
 
 **Attendance**
+
 | Member | Attendance |
 | ----------- | ----------- |
 | Isaac Joffe | &#9745; |
@@ -12,10 +14,12 @@ October 11, 2023
 | David Onchuru | &#9745; |
 
 **Agenda**
+
  - How will we create our UI Storyboards and CRC Cards?
    - We will use Figma for design
 
 **Previous Tasks**
+
 | Member | Previous Task |
 | ----------- | ----------- |
 | Isaac Joffe | N/A |
@@ -26,6 +30,7 @@ October 11, 2023
 | David Onchuru | N/A |
 
 **New Tasks**
+
 | Member | New Task |
 | ----------- | ----------- |
 | Isaac Joffe | UI Storyboards and CRC Cards |
@@ -36,8 +41,10 @@ October 11, 2023
 | David Onchuru | UI Storyboards and CRC Cards |
 
 **Action Items**
+
  - Make Figma accounts
  - Inspect requirements and clarify ambiguities
 
 **Other Notes**
+
  - Team will meet on Saturday, October 14, 2023, to review progress on Project Part 2 and finalize deliverables
