@@ -1,8 +1,6 @@
-> [Wiki Home](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki)
+**[Wiki Home](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki)**
 
-
-
-**Design Documentation**
+**[Design Documentation](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Design-Documentation)**
 
 > [UI Storyboard Visuals](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/UI-Storyboard-Visuals)
 
@@ -11,7 +9,7 @@
 > [CRC Cards](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/CRC-Cards)
 
 
-**Project Resources**
+**[Project Resources](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Project-Resources)**
 
 > [Meeting Minutes](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Meeting-Minutes)
 
