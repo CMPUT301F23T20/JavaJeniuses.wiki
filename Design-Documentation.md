@@ -1,1 +1,6 @@
-This page contains documentation for the design of our app. This includes our [UI storyboards](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/UI-Storyboard-Visuals), our class [UML diagrams](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/UML-Diagram), and our class [CRC cards](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/CRC-Cards).
+This page contains documentation for the design of our app. This includes our 
+## [UI Storyboards](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/UI-Storyboard-Visuals)
+
+## [UML Diagrams](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/UML-Diagram)
+
+## [CRC Cards](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/CRC-Cards)
