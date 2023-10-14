@@ -6,7 +6,7 @@
 <summary><a href="https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Design-Documentation">Design Documentation</a></summary>
 <br>
 
-   - [UI Storyboard](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/UI-Storyboards)
+   - [UI Storyboards](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/UI-Storyboards)
    - [UML Diagram](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/UML-Diagram)
    - [CRC Cards](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/CRC-Class-Cards)
 
