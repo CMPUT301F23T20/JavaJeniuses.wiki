@@ -18,6 +18,7 @@
 
 <ul>
   <li><a href="https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Project-Resources">Project Resources</a></li>
+</ul>
   <details>
   <summary><a href="https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Meeting-Minutes">Meeting Minutes</a></summary>
   <br>
@@ -28,7 +29,5 @@
   </ul>
 
   </details>
-  </li>
-</ul>
 
 </details>
