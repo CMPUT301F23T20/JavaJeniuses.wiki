@@ -1,4 +1,4 @@
-Welcome to the JavaJeniuses wiki! This page contains all the information about our project.
+# Welcome to the JavaJeniuses wiki! This page contains all the information about our project.
 
 
 #Application Description
