@@ -18,17 +18,17 @@
 
 <ul>
   <li><a href="https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Project-Resources">Project Resources</a></li>
-  <li> <details>
-       <summary><a href="https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Meeting-Minutes">Meeting Minutes</a></summary>
-       <br>
+  <details>
+  <summary><a href="https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Meeting-Minutes">Meeting Minutes</a></summary>
+  <br>
 
-       <ul>
-         <li><a href="https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/10-11-Meeting">October 11</a></li>
-         <li><a href="https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Meeting-Minutes-Template">Template</a></li>
-       </ul>
+  <ul>
+    <li><a href="https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/10-11-Meeting">October 11</a></li>
+    <li><a href="https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Meeting-Minutes-Template">Template</a></li>
+  </ul>
 
-   </details>
-   </li>
+  </details>
+  </li>
 </ul>
 
 </details>
