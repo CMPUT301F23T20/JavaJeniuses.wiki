@@ -11,9 +11,7 @@
 
  - [Project Resources](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Project-Resources)
 
-<details><summary>
-[Meeting Minutes](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Project-Resources)
-</summary>
+<details><summary><a href="https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Project-Resources">Meeting Minutes</a></summary>
 
 <br>
 
