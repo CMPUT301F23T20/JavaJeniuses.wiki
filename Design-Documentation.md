@@ -12,7 +12,7 @@ Explore the CRC (Class Responsibility Collaboration) cards used in our project d
 
 Visualize the user interface design with our UI storyboards:
 
-- [UI Storyboards](link-to-ui-storyboards)
+- [UI Storyboard Visuals](link-to-ui-storyboards)
 
 ## UML Diagrams
 
