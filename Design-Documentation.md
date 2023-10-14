@@ -14,8 +14,8 @@ Visualize the user interface design with our UI storyboards:
 
 - [UI Storyboard Visuals](link-to-ui-storyboards)
 
-## UML Diagrams
+## UML
 
 Get insights into the class structure and relationships with our UML (Unified Modeling Language) diagrams:
 
-- [UML Diagrams](link-to-uml-diagrams)
+- [UML Class Diagrams](link-to-uml-diagrams)
