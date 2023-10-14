@@ -1,9 +1,19 @@
-Welcome to the JavaJeniuses wiki! This page contains all the information about our project.
+# Welcome to the JavaJeniuses Wiki
 
-**Application Description**
-> Home Inventory Manager is a user-friendly and flexible Android application designed to help individuals efficiently create and manage an inventory of their belongings for various purposes, such as insurance, organization, and record-keeping. This app is tailored to meet the specific needs of homeowners and renters who want a simple, attractive, and intuitive solution for tracking their valuable possessions.
+This page serves as the central hub for all the essential information about our project.
 
+## **Application Description**
 
-Information about our design documentation is available at the [design documentation page](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Design-Documentation). This page contains our [UI storyboards](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/UI-Storyboard-Visuals), our class [UML diagrams](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/UML-Diagram), and our class [CRC cards](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/CRC-Cards).
+Home Inventory Manager is a user-friendly and flexible Android application designed to help individuals efficiently create and manage an inventory of their belongings for various purposes, such as insurance, organization, and record-keeping. This app is tailored to meet the specific needs of homeowners and renters who want a simple, attractive, and intuitive solution for tracking their valuable possessions.
 
-Information about project management is available at the [project information page](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Project-Information). This page contains our [resources used](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Project-Resources) and our [weekly meeting minutes](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Meeting-Minutes).
+## **Application Design**
+
+Explore the design and structure of our application:
+
+- [Design Documentation](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Design-Documentation) - Dive into the comprehensive design documentation, including UI storyboards, class UML diagrams, and class CRC cards.
+
+## **Project Management**
+
+Stay informed about the management and progress of our project:
+
+- [Project Information](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Project-Information) - Discover the resources used and get access to our weekly meeting minutes.
