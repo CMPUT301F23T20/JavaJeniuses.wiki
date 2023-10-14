@@ -1,5 +1,4 @@
-Welcome to the JavaJeniuses Wiki
-================================
+<title>Welcome to the JavaJeniuses Wiki</title>
 
 This page serves as the central hub for all the essential information about our project.
 
