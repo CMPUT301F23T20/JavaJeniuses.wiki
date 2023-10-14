@@ -1,55 +1,62 @@
 **Date**
 
-`Date the meeting took place`
+October 11, 2023
 
 ***
 **Attendance**
 
 | Member | Attendance |
 | ----------- | ----------- |
-| Isaac Joffe | &#9745; `if present, else` &#9746; |
-| Tyler Hoekstra | &#9745; `if present, else` &#9746; |
-| Tomasz Ayobahan | &#9745; `if present, else` &#9746; |
-| Kareem Assaf | &#9745; `if present, else` &#9746; |
-| Sumaiya Salsabil | &#9745; `if present, else` &#9746; |
-| David Onchuru | &#9745; `if present, else` &#9746; |
+| Isaac Joffe | &#9745; |
+| Tyler Hoekstra | &#9745; |
+| Tomasz Ayobahan | &#9745; |
+| Kareem Assaf | &#9745; |
+| Sumaiya Salsabil | &#9745; |
+| David Onchuru | &#9745; |
 
 ***
 **Agenda**
 
- - `Topic to be discussed in meeting`
-   - `Result of discussion`
+ - How should we assign risk, timeline, and story points to issues?
+   - We assigned values to each issue in backlog representing a user story
+ - How will we create our UI Storyboards and CRC Cards?
+   - We will use Figma for design
+ - What general structure should our app have?
+   - Discussed general look and feel of app
+ - Should we used fragments or activities?
+   - Discussed pros and cons and asked our team TA
 
 ***
 **Previous Tasks**
 
 | Member | Previous Task |
 | ----------- | ----------- |
-| Isaac Joffe | `Task assigned during the previous sprint` |
-| Tyler Hoekstra | `Task assigned during the previous sprint` |
-| Tomasz Ayobahan | `Task assigned during the previous sprint` |
-| Kareem Assaf | `Task assigned during the previous sprint` |
-| Sumaiya Salsabil | `Task assigned during the previous sprint` |
-| David Onchuru | `Task assigned during the previous sprint` |
+| Isaac Joffe | N/A |
+| Tyler Hoekstra | N/A |
+| Tomasz Ayobahan | N/A |
+| Kareem Assaf | N/A |
+| Sumaiya Salsabil | N/A |
+| David Onchuru | N/A |
 
 ***
 **New Tasks**
 
 | Member | New Task |
 | ----------- | ----------- |
-| Isaac Joffe | `Task assigned for the upcoming sprint` |
-| Tyler Hoekstra | `Task assigned for the upcoming sprint` |
-| Tomasz Ayobahan | `Task assigned for the upcoming sprint` |
-| Kareem Assaf | `Task assigned for the upcoming sprint` |
-| Sumaiya Salsabil | `Task assigned for the upcoming sprint` |
-| David Onchuru | `Task assigned for the upcoming sprint` |
+| Isaac Joffe | UI Storyboards and CRC Cards |
+| Tyler Hoekstra | UI Storyboards and CRC Cards |
+| Tomasz Ayobahan | UI Storyboards and CRC Cards |
+| Kareem Assaf | UI Storyboards and CRC Cards |
+| Sumaiya Salsabil | UI Storyboards and CRC Cards |
+| David Onchuru | UI Storyboards and CRC Cards |
 
 ***
 **Action Items**
 
- - `Immediate steps to take following meeting`
+ - Make Figma accounts
+ - Inspect requirements and clarify ambiguities
 
 ***
 **Other Notes**
 
- - `Any other notable things that came from the meeting`
+ - Team will meet on Saturday, October 14, 2023, at 4:00PM to review progress on Project Part 2 and finalize deliverables
