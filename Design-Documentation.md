@@ -18,4 +18,4 @@ Visualize the user interface design with our UI storyboards:
 
 Get insights into the class structure and relationships with our UML (Unified Modeling Language) diagrams:
 
-- [UML Diagrams](link-to-uml-diagrams)
+- [UML Diagrams](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/UML-Diagram)
