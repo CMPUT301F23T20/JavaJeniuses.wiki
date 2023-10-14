@@ -1,6 +1,6 @@
 **Date**
 
-October 11, 2023
+October 14, 2023
 
 ***
 **Attendance**
@@ -17,46 +17,51 @@ October 11, 2023
 ***
 **Agenda**
 
- - How should we assign risk, timeline, and story points to issues?
-   - We assigned values to each issue in backlog representing a user story
+ - How do we want our UI to look?
+   - We picked our color scheme as:
+     0e131f : Rich Black
+     27cec6 : Robin Egg Blue
+     a997df : Tropical Indigo
+     a1e8af : Celadon
+     ffffff : White
  - How will we create our UI Storyboards and CRC Cards?
-   - We will use Figma for design
+   - We used Figma for design
  - What general structure should our app have?
    - Discussed general look and feel of app
  - Should we used fragments or activities?
-   - Discussed pros and cons and asked our team TA
+   - We decided to use both appropriately
+ 
 
 ***
 **Previous Tasks**
 
 | Member | Previous Task |
 | ----------- | ----------- |
-| Isaac Joffe | N/A |
-| Tyler Hoekstra | N/A |
-| Tomasz Ayobahan | N/A |
-| Kareem Assaf | N/A |
-| Sumaiya Salsabil | N/A |
-| David Onchuru | N/A |
+| Isaac Joffe | Make Figma account and build CRC cards |
+| Tyler Hoekstra | Make Figma account and design UI mockup |
+| Tomasz Ayobahan | Make Figma account and design UI mockup |
+| Kareem Assaf | Make Figma account and create wiki |
+| Sumaiya Salsabil | Make Figma account and design UI mockup |
+| David Onchuru | Make Figma account and design UI mockup |
 
 ***
 **New Tasks**
 
 | Member | New Task |
 | ----------- | ----------- |
-| Isaac Joffe | UI Storyboards and CRC Cards |
-| Tyler Hoekstra | UI Storyboards and CRC Cards |
-| Tomasz Ayobahan | UI Storyboards and CRC Cards |
-| Kareem Assaf | UI Storyboards and CRC Cards |
-| Sumaiya Salsabil | UI Storyboards and CRC Cards |
-| David Onchuru | UI Storyboards and CRC Cards |
+| Isaac Joffe |  |
+| Tyler Hoekstra |  |
+| Tomasz Ayobahan |  |
+| Kareem Assaf |  |
+| Sumaiya Salsabil |  |
+| David Onchuru |  |
 
 ***
 **Action Items**
 
- - Make Figma accounts
- - Inspect requirements and clarify ambiguities
+ - Inspect requirements and clarify ambiguities with our TA
 
 ***
 **Other Notes**
 
- - Team will meet on Saturday, October 14, 2023, at 4:00PM to review progress on Project Part 2 and finalize deliverables
+ - Team will meet on Wednesday, October 14, 2023, at 4:00PM during lab hours to present our Figma mockup, CRC cards and clarify on the questions we had.
