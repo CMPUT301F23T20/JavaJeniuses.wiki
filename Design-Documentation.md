@@ -12,7 +12,7 @@ Explore the CRC (Class Responsibility Collaboration) cards used in our project d
 
 Visualize the user interface design with our UI storyboards:
 
-- [UI Storyboards](link-to-ui-storyboards)
+- [UI Storyboards](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/UI-Storyboards)
 
 ## UML Class Diagrams
 
