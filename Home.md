@@ -1,6 +1,6 @@
 Welcome to the JavaJeniuses wiki! This page contains all the information about our project.
 
-## Application Description
+Application Description
 
 Home Inventory Manager is a user-friendly and flexible Android application designed to help individuals efficiently create and manage an inventory of their belongings for various purposes, such as insurance, organization, and record-keeping. This app is tailored to meet the specific needs of homeowners and renters who want a simple, attractive, and intuitive solution for tracking their valuable possessions.
 
