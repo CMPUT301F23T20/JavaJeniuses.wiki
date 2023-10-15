@@ -49,12 +49,12 @@ October 14, 2023
 
 | Member | New Task |
 | ----------- | ----------- |
-| Isaac Joffe |  |
-| Tyler Hoekstra |  |
-| Tomasz Ayobahan |  |
-| Kareem Assaf |  |
-| Sumaiya Salsabil |  |
-| David Onchuru |  |
+| Isaac Joffe | TBD |
+| Tyler Hoekstra | TBD |
+| Tomasz Ayobahan | TBD |
+| Kareem Assaf | TBD |
+| Sumaiya Salsabil | TBD |
+| David Onchuru | TBD |
 
 ***
 **Action Items**
@@ -64,4 +64,4 @@ October 14, 2023
 ***
 **Other Notes**
 
- - Team will meet on Wednesday, October 14, 2023, at 4:00PM during lab hours to present our Figma mockup, CRC cards and clarify on the questions we had.
+ - Team will meet on Wednesday, October 14, 2023, at 5:00PM during our lab session to present our UI mockups and CRC cards and to clarify the questions we have
