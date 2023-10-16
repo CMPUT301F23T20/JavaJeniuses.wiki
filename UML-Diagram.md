@@ -1,1 +1,1 @@
-This page is for UML diagram
+UML Diagrams will be added once required.
