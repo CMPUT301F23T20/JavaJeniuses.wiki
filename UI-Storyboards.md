@@ -1,3 +1,4 @@
 The following UI storyboard mockups outline our initial application interface design.
 
+![CMPUT301 Project - GUI](https://github.com/CMPUT301F23T20/JavaJeniuses/assets/89994695/370bcb98-2951-4b05-bfa3-8a66c91b92b4)
 Alternatively, the PDF formats of the [full user interface](https://github.com/CMPUT301F23T20/JavaJeniuses/files/12919709/CMPUT301.Project.-.GUI.1.pdf) and [each individual screen](https://github.com/CMPUT301F23T20/JavaJeniuses/files/12919718/CMPUT301.Project.-.GUI.pdf) may be viewed.
