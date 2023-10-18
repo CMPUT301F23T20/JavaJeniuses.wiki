@@ -64,4 +64,4 @@ October 14, 2023
 ***
 **Other Notes**
 
- - Team will meet on Wednesday, October 14, 2023, at 5:00PM during our lab session to present our UI mockups and CRC cards and to clarify the questions we have
+ - Team will meet on Wednesday, October 18, 2023, at 5:00PM during our lab session to present our UI mockups and CRC cards and to clarify the questions we have
