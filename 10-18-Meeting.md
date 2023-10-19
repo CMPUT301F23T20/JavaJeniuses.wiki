@@ -47,7 +47,7 @@ October 18, 2023
 ***
 **Action Items**
 
- - `Immediate steps to take following meeting`
+ - Get the basic Android Studio project made and pushed
 
 ***
 **Other Notes**
