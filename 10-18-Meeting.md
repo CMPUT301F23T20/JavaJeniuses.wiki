@@ -18,7 +18,7 @@ October 18, 2023
 **Agenda**
 
  - How should we progress to the next stages of the project?
-   - Answer
+   - We made and pushed an android studio project for us to start working on
 
 ***
 **Previous Tasks**
@@ -37,17 +37,17 @@ October 18, 2023
 
 | Member | New Task |
 | ----------- | ----------- |
-| Isaac Joffe | `Task assigned for the upcoming sprint` |
-| Tyler Hoekstra | `Task assigned for the upcoming sprint` |
-| Tomasz Ayobahan | `Task assigned for the upcoming sprint` |
-| Kareem Assaf | `Task assigned for the upcoming sprint` |
-| Sumaiya Salsabil | `Task assigned for the upcoming sprint` |
-| David Onchuru | `Task assigned for the upcoming sprint` |
+| Isaac Joffe | Play around with app template and structure |
+| Tyler Hoekstra | Play around with app template and structure |
+| Tomasz Ayobahan | Play around with app template and structure |
+| Kareem Assaf | Play around with app template and structure |
+| Sumaiya Salsabil | Play around with app template and structure |
+| David Onchuru | Play around with app template and structure |
 
 ***
 **Action Items**
 
- - Get the basic Android Studio project made and pushed
+ - None
 
 ***
 **Other Notes**
