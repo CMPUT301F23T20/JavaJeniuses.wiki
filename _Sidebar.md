@@ -28,6 +28,7 @@
   <ul>
     <li><a href="https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/10-11-Meeting">October 11</a></li>
     <li><a href="https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/10-14-Meeting">October 14</a></li>
+    <li><a href="https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/10-18-Meeting">October 18</a></li>
     <li><a href="https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Meeting-Minutes-Template">Template</a></li>
   </ul>
 
