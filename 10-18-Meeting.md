@@ -47,7 +47,7 @@ October 18, 2023
 ***
 **Action Items**
 
- - None
+ - We will start to meet every Saturday at 4PM to work on the project
 
 ***
 **Other Notes**
