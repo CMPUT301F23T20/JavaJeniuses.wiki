@@ -37,12 +37,12 @@ October 21, 2023
 
 | Member | New Task |
 | ----------- | ----------- |
-| Isaac Joffe | `Task assigned for the upcoming sprint` |
-| Tyler Hoekstra | `Task assigned for the upcoming sprint` |
-| Tomasz Ayobahan | `Task assigned for the upcoming sprint` |
-| Kareem Assaf | `Task assigned for the upcoming sprint` |
-| Sumaiya Salsabil | `Task assigned for the upcoming sprint` |
-| David Onchuru | `Task assigned for the upcoming sprint` |
+| Isaac Joffe | N/A |
+| Tyler Hoekstra | Design main app toolbar |
+| Tomasz Ayobahan | Start making UML diagrams |
+| Kareem Assaf | Design main ListView to display items |
+| Sumaiya Salsabil | N/A |
+| David Onchuru | N/A |
 
 ***
 **Action Items**
