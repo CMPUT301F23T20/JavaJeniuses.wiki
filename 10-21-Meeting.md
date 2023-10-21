@@ -48,6 +48,7 @@ October 21, 2023
 **Action Items**
 
  - Kareem and Tyler finish their tasks and merge to main so other members can play around with them
+ - Team will meet on Wednesday, November 1, 2023, at 5:00PM during our lab session
 
 ***
 **Other Notes**
