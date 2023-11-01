@@ -37,8 +37,8 @@ November 1, 2023
 
 | Member | New Task |
 | ----------- | ----------- |
-| Isaac Joffe | `Task assigned for the upcoming sprint` |
-| Tyler Hoekstra | `Task assigned for the upcoming sprint` |
+| Isaac Joffe | Working on input validation and view/edit screen |
+| Tyler Hoekstra | Working on multi-selection task for deletion |
 | Tomasz Ayobahan | `Task assigned for the upcoming sprint` |
 | Kareem Assaf | `Task assigned for the upcoming sprint` |
 | Sumaiya Salsabil | `Task assigned for the upcoming sprint` |
