@@ -43,7 +43,7 @@ November 1, 2023
 | Tyler Hoekstra | Working on multi-selection task for deletion |
 | Tomasz Ayobahan | Set up firestore and login screen |
 | Kareem Assaf | Add date inputs |
-| Sumaiya Salsabil | `Task assigned for the upcoming sprint` |
+| Sumaiya Salsabil | Working on sorting the list of items by date in ascending & descending order |
 | David Onchuru | Working on adding total estimated value of list of items |
 
 ***
