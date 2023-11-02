@@ -17,37 +17,37 @@ October 25, 2023
 ***
 **Agenda**
 
- - `Topic to be discussed in meeting`
-   - `Result of discussion`
+ - How to move forward through midterms
+   - Not much will get done, we will crunch next week
 
 ***
 **Previous Tasks**
 
 | Member | Previous Task |
 | ----------- | ----------- |
-| Isaac Joffe | `Task assigned during the previous sprint` |
-| Tyler Hoekstra | `Task assigned during the previous sprint` |
-| Tomasz Ayobahan | `Task assigned during the previous sprint` |
-| Kareem Assaf | `Task assigned during the previous sprint` |
-| Sumaiya Salsabil | `Task assigned during the previous sprint` |
-| David Onchuru | `Task assigned during the previous sprint` |
+| Isaac Joffe | N/A |
+| Tyler Hoekstra | Design main app toolbar |
+| Tomasz Ayobahan | Start making UML diagrams |
+| Kareem Assaf | Design main ListView to display items |
+| Sumaiya Salsabil | N/A |
+| David Onchuru | N/A |
 
 ***
 **New Tasks**
 
 | Member | New Task |
 | ----------- | ----------- |
-| Isaac Joffe | `Task assigned for the upcoming sprint` |
-| Tyler Hoekstra | `Task assigned for the upcoming sprint` |
-| Tomasz Ayobahan | `Task assigned for the upcoming sprint` |
-| Kareem Assaf | `Task assigned for the upcoming sprint` |
-| Sumaiya Salsabil | `Task assigned for the upcoming sprint` |
-| David Onchuru | `Task assigned for the upcoming sprint` |
+| Isaac Joffe | N/A |
+| Tyler Hoekstra | N/A |
+| Tomasz Ayobahan | N/A |
+| Kareem Assaf | N/A |
+| Sumaiya Salsabil | N/A |
+| David Onchuru | N/A |
 
 ***
 **Action Items**
 
- - `Immediate steps to take following meeting`
+ - Study for midterms -- not very much work will get done
 
 ***
 **Other Notes**
