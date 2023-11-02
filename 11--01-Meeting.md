@@ -44,7 +44,7 @@ November 1, 2023
 | Tomasz Ayobahan | Set up firestore and login screen |
 | Kareem Assaf | Add date inputs |
 | Sumaiya Salsabil | `Task assigned for the upcoming sprint` |
-| David Onchuru | `Task assigned for the upcoming sprint` |
+| David Onchuru | Working on adding total estimated value of list of items |
 
 ***
 **Action Items**
