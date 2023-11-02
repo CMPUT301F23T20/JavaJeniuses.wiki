@@ -17,8 +17,10 @@ November 1, 2023
 ***
 **Agenda**
 
- - `Topic to be discussed in meeting`
-   - `Result of discussion`
+ - What user stories will be worked on
+   - We will primarily work on Items and List of Items functionality
+ - How will we make UML diagrams
+   - LucidChart, Tomasz is very passionate about it
 
 ***
 **Previous Tasks**
@@ -40,7 +42,7 @@ November 1, 2023
 | Isaac Joffe | Working on input validation and view/edit screen |
 | Tyler Hoekstra | Working on multi-selection task for deletion |
 | Tomasz Ayobahan | Set up firestore and login screen |
-| Kareem Assaf | `Task assigned for the upcoming sprint` |
+| Kareem Assaf | Add date inputs |
 | Sumaiya Salsabil | `Task assigned for the upcoming sprint` |
 | David Onchuru | `Task assigned for the upcoming sprint` |
 
@@ -55,3 +57,4 @@ November 1, 2023
 
  - Progress still looks good for now
  - No real submission, GitHub is checked out at Part 3 deadline
+ - Should probably add multi-delete and item-delete both, maybe not for Part 3
