@@ -25,12 +25,12 @@ November 1, 2023
 
 | Member | Previous Task |
 | ----------- | ----------- |
-| Isaac Joffe | `Task assigned during the previous sprint` |
-| Tyler Hoekstra | `Task assigned during the previous sprint` |
-| Tomasz Ayobahan | `Task assigned during the previous sprint` |
-| Kareem Assaf | `Task assigned during the previous sprint` |
-| Sumaiya Salsabil | `Task assigned during the previous sprint` |
-| David Onchuru | `Task assigned during the previous sprint` |
+| Isaac Joffe | N/A |
+| Tyler Hoekstra | N/A |
+| Tomasz Ayobahan | N/A |
+| Kareem Assaf | N/A |
+| Sumaiya Salsabil | N/A |
+| David Onchuru | N/A |
 
 ***
 **New Tasks**
@@ -39,7 +39,7 @@ November 1, 2023
 | ----------- | ----------- |
 | Isaac Joffe | Working on input validation and view/edit screen |
 | Tyler Hoekstra | Working on multi-selection task for deletion |
-| Tomasz Ayobahan | `Task assigned for the upcoming sprint` |
+| Tomasz Ayobahan | Set up firestore and login screen |
 | Kareem Assaf | `Task assigned for the upcoming sprint` |
 | Sumaiya Salsabil | `Task assigned for the upcoming sprint` |
 | David Onchuru | `Task assigned for the upcoming sprint` |
@@ -47,9 +47,11 @@ November 1, 2023
 ***
 **Action Items**
 
- - `Immediate steps to take following meeting`
+ - Continue work
+ - Aim for Items and List of Items and Profile user stories for Part 3 (12 out of 22 total)
 
 ***
 **Other Notes**
 
- - `Any other notable things that came from the meeting`
+ - Progress still looks good for now
+ - No real submission, GitHub is checked out at Part 3 deadline
