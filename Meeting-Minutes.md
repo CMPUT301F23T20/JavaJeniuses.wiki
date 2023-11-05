@@ -6,6 +6,9 @@ This page contains a record of our weekly meetings. This is done to maintain a r
  - [October 14](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/10-14-Meeting)
  - [October 18](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/10-18-Meeting)
  - [October 21](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/10-21-Meeting)
+ - [October 25](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/10-25-Meeting)
+ - [November 1](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/11--01-Meeting)
+ - [November 4](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/11-04-Meeting)
 
 **Meeting Minutes Template**
  - [Template](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Meeting-Minutes-Template)
