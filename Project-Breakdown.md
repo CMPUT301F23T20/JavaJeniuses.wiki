@@ -28,21 +28,31 @@ Functionality that does not rely on the Android ecosystem has been validated thr
 
  > Document your object-oriented design using a UML class diagram (or diagrams), including details on key attributes and methods. Add notes as appropriate to clarify. The diagram(s) will likely evolve.
 
+[UML diagrams](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/UML-Diagram) documenting our object-oriented design are available.
+
 ### Product Backlog
 
  > Update the requirements as appropriate. Note which user stories are done at this checkpoint.
+
+We have been keeping track of user stories and other tasks in our [GitHub Project page](https://github.com/orgs/CMPUT301F23T20/projects/2/views/1).
 
 ### User Interface Mockups and Storyboard Sequences
 
  > Update these diagrams as appropriate.
 
+These diagrams have been updated. Both the original and revised versions of the [CRC Cards](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/CRC-Cards) and [UI Storyboards](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/UI-Storyboards) are available.
+
 ### Sprint Planning and Reviews
 
  > Maintain a record of what user stories are planned for each weekly sprint at its start, including who is to work on them. For each intermediate week, in the lab, have a sprint review with your TA mentor and all team members present to review the completed user stories.
 
+We have been meeting twice per week and [keeping a record](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Meeting-Minutes) of attendance, discussion topics, and decisions made. We have interacted with the laboratory TA to receive feedback and demonstrate initial prototypes.
+
 ### Demonstration
 
  > During your team's assigned lab section after the due date (or possibly at a mutually arranged time), you must demo your working prototype to your TA mentor. All team members have to attend the demo.
+
+This will occur in the laboratory after reading week.
 
 ### Tool use
 
