@@ -1,7 +1,9 @@
 The following outlines where to find each of the submission deliverables for Project Part 3.
 
 ### Addressing Feedback
+
  > Address any TA feedback on the previous project part.
+
 The only feedback received was that we should integrate the GitHub milestones feature into our project -- we made [this](https://github.com/CMPUT301F23T20/JavaJeniuses/milestone/1) change.
 
 Code Base of Prototype:
