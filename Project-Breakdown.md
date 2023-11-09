@@ -16,7 +16,7 @@ All source code is high quality and has useful comments. The current project sup
 
  > For each source code file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your model classes and their public methods (at least).
 
-Each and every class and method in our source code has a [JavaDoc](). Since there is only one class per file, this leading JavaDoc outlines the purpose of the file within the application.
+Each and every class and method in our source code has a [JavaDoc](https://github.com/CMPUT301F23T20/JavaJeniuses/tree/main/JavaDoc). Since there is only one class per file, this leading JavaDoc outlines the purpose of the file within the application.
 
 ### Test Cases
 
