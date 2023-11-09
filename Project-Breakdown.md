@@ -12,7 +12,7 @@ The only feedback received was that we should integrate the GitHub milestones fe
 
 All source code is high quality and has useful comments. The current project supports 12 of the 22 provided user stories ([1.1](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/1), [1.2](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/2), [1.3](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/3), [1.4](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/4), [2.1](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/5), [2.2](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/6), [2.3](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/7), [2.4](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/8), [2.5](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/9), [2.6](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/10), [2.7](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/11), [6.1](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/22)), representing over half of the application's functionality.
 
-### Code Documentation:
+### Code Documentation
 
  > For each source code file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your model classes and their public methods (at least).
 
