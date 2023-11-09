@@ -16,23 +16,36 @@ All source code is high quality and has useful comments. The current project sup
 
  > For each source code file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your model classes and their public methods (at least).
 
-Test Cases:
-Write runnable tests for your model and control classes. Provide intent tests for the requirements you have done. Deliver the test code to your source repository. If you have test data files, also include those. Test data should be realistic.
+Each and every class and method in our source code has a [JavaDoc](). Since there is only one class per file, this leading JavaDoc outlines the purpose of the file within the application.
 
-Object-Oriented Design:
-Document your object-oriented design using a UML class diagram (or diagrams), including details on key attributes and methods. Add notes as appropriate to clarify. The diagram(s) will likely evolve.
+### Test Cases
 
-Product Backlog:
-Update the requirements as appropriate. Note which user stories are done at this checkpoint.
+ > Write runnable tests for your model and control classes. Provide intent tests for the requirements you have done. Deliver the test code to your source repository. If you have test data files, also include those. Test data should be realistic.
 
-User Interface Mockups and Storyboard Sequences:
-Update these diagrams as appropriate.
+Functionality that does not rely on the Android ecosystem has been validated through [unit tests](https://github.com/CMPUT301F23T20/JavaJeniuses/tree/main/InventoryManager/app/src/test/java/com/example/inventorymanager). The overall behavior of the application has been verified through [Android UI tests](https://github.com/CMPUT301F23T20/JavaJeniuses/tree/main/InventoryManager/app/src/androidTest/java/com/example/inventorymanager).
 
-Sprint Planning and Reviews:
-Maintain a record of what user stories are planned for each weekly sprint at its start, including who is to work on them. For each intermediate week, in the lab, have a sprint review with your TA mentor and all team members present to review the completed user stories.
+### Object-Oriented Design
 
-Demonstration:
-During your team's assigned lab section after the due date (or possibly at a mutually arranged time), you must demo your working prototype to your TA mentor. All team members have to attend the demo.
+ > Document your object-oriented design using a UML class diagram (or diagrams), including details on key attributes and methods. Add notes as appropriate to clarify. The diagram(s) will likely evolve.
 
-Tool use:
-Regular and consistent use of GitHub by all team members to share files for the project deliverables, to effectively track issues, and to manage tasks.
+### Product Backlog
+
+ > Update the requirements as appropriate. Note which user stories are done at this checkpoint.
+
+### User Interface Mockups and Storyboard Sequences
+
+ > Update these diagrams as appropriate.
+
+### Sprint Planning and Reviews
+
+ > Maintain a record of what user stories are planned for each weekly sprint at its start, including who is to work on them. For each intermediate week, in the lab, have a sprint review with your TA mentor and all team members present to review the completed user stories.
+
+### Demonstration
+
+ > During your team's assigned lab section after the due date (or possibly at a mutually arranged time), you must demo your working prototype to your TA mentor. All team members have to attend the demo.
+
+### Tool use
+
+ > Regular and consistent use of GitHub by all team members to share files for the project deliverables, to effectively track issues, and to manage tasks.
+
+All team members have been actively [contributing](https://github.com/CMPUT301F23T20/JavaJeniuses/graphs/contributors) to our repository. We have all made commits and have been using many features of GitHub, including pull requests, code reviews, branching and merging, issues, projects, milestones, and more.
