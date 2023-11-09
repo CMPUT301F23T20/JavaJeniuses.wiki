@@ -6,11 +6,15 @@ The following outlines where to find each of the submission deliverables for Pro
 
 The only feedback received was that we should integrate the GitHub milestones feature into our project -- we made [this](https://github.com/CMPUT301F23T20/JavaJeniuses/milestone/1) change.
 
-Code Base of Prototype:
-Your source code will be inspected. The code should conform to Java coding conventions. Your prototype should provide something tangible to the user, supporting about half the requirements. Maintain the source code in your source repository.
+### Code Base of Prototype
 
-Code Documentation:
-For each source code file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your model classes and their public methods (at least).
+ > Your source code will be inspected. The code should conform to Java coding conventions. Your prototype should provide something tangible to the user, supporting about half the requirements. Maintain the source code in your source repository.
+
+All source code is high quality and has useful comments. The current project supports 12 of the 22 provided user stories ([1.1](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/1), [1.2](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/2), [1.3](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/3), [1.4](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/4), [2.1](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/5), [2.2](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/6), [2.3](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/7), [2.4](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/8), [2.5](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/9), [2.6](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/10), [2.7](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/11), [6.1](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/22)), representing over half of the application's functionality.
+
+### Code Documentation:
+
+ > For each source code file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your model classes and their public methods (at least).
 
 Test Cases:
 Write runnable tests for your model and control classes. Provide intent tests for the requirements you have done. Deliver the test code to your source repository. If you have test data files, also include those. Test data should be realistic.
