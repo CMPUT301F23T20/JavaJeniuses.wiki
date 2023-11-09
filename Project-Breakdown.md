@@ -4,7 +4,7 @@ The following outlines where to find each of the submission deliverables for Pro
 
  > Address any TA feedback on the previous project part.
 
-The only feedback received was that we should integrate the GitHub milestones feature into our project -- we made [this](https://github.com/CMPUT301F23T20/JavaJeniuses/milestone/1) change.
+The only feedback received was that we should integrate the GitHub milestones feature into our project -- we made [this change](https://github.com/CMPUT301F23T20/JavaJeniuses/milestone/1).
 
 ### Code Base of Prototype
 
