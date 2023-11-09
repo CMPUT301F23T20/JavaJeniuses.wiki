@@ -1,6 +1,6 @@
 **Date**
 
-November 4, 2023
+`Date the meeting took place`
 
 ***
 **Attendance**
@@ -17,43 +17,40 @@ November 4, 2023
 ***
 **Agenda**
 
- - Ensure main still works
-   - Lots of activity and PRs, but resolved issue on main
- - Decide what needs to be done for half-way point
-   - Decided on 12 user stories to complete (12/22 > 50%)
- - How should we split up documentation and auxiliary work
-   - Some is the responsibility of the person doing the user story, some is team-based
+ - Plan for final steps of part 3
+   - Assigned remaining tasks and worked for almost the full lab session
 
 ***
 **Previous Tasks**
 
 | Member | Previous Task |
 | ----------- | ----------- |
-| Isaac Joffe | View/edit screen, input validation  |
-| Tyler Hoekstra | Multi-selection for deletion |
-| Tomasz Ayobahan | Firestore and login |
-| Kareem Assaf | Date inputs |
-| Sumaiya Salsabil | Sorting |
-| David Onchuru | Estimated value |
+| Isaac Joffe | Firestore, Javadoc, Unit testing, UML |
+| Tyler Hoekstra | Javadocs, UI testing |
+| Tomasz Ayobahan | Login authentication |
+| Kareem Assaf | UI Testing, UML |
+| Sumaiya Salsabil | Filtering, Sorting |
+| David Onchuru | Filtering, Sorting |
 
 ***
 **New Tasks**
 
 | Member | New Task |
 | ----------- | ----------- |
-| Isaac Joffe | Documentation, testing |
-| Tyler Hoekstra | Documentation, testing |
-| Tomasz Ayobahan | Login framework |
-| Kareem Assaf | Input validation, documentation |
-| Sumaiya Salsabil | Sorting |
-| David Onchuru | Estimated value, filtering |
+| Isaac Joffe | Update CRC |
+| Tyler Hoekstra | UI testing |
+| Tomasz Ayobahan | Update Figma |
+| Kareem Assaf | UI testing |
+| Sumaiya Salsabil | UML |
+| David Onchuru | Unit testing |
 
 ***
 **Action Items**
 
- - Continue working on all fronts
+ - Finish all deliverables
 
 ***
 **Other Notes**
 
- - N/A
+ - TA says good progress
+ - TA says launch issue should be fixed
