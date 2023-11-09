@@ -19,7 +19,8 @@
 
 <ul>
   <li><a href="https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Project-Resources">Project Resources</a></li>
-  <li><a href="https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Project-Glossary">Project Glossary</a></li>
+  <li><a href="https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Project-Breakdown">Project Breakdown</a></li>
+    <li><a href="https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Project-Glossary">Project Glossary</a></li>
 </ul>
 
 </details>
