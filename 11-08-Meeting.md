@@ -1,6 +1,6 @@
 **Date**
 
-`Date the meeting took place`
+November 8, 2023
 
 ***
 **Attendance**
@@ -48,6 +48,9 @@
 **Action Items**
 
  - Finish all deliverables
+   - UI tests for input validation, login and item data
+   - Update CRC cards
+   - Move over complete user stories and tasks
 
 ***
 **Other Notes**
