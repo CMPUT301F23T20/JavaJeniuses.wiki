@@ -2,7 +2,9 @@
 
 ![javajeniuses](https://github.com/CMPUT301F23T20/JavaJeniuses/assets/122174355/52187a87-eec3-4956-a3e8-5bbb08aa99df)
 
-This page serves as the central hub for all the essential information about our project
+This page serves as the central hub for all the essential information about our project.
+
+The [Project Breakdown](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Project-Breakdown) page contains specific information about our submission deliverables for Project Part 3.
 
 ## **Application Description**
 
