@@ -22,7 +22,7 @@ Each and every class and method in our source code has a [JavaDoc](https://githu
 
  > Write runnable tests for your model and control classes. Provide intent tests for the requirements you have done. Deliver the test code to your source repository. If you have test data files, also include those. Test data should be realistic.
 
-Functionality that does not rely on the Android ecosystem has been validated through [unit tests](https://github.com/CMPUT301F23T20/JavaJeniuses/tree/main/InventoryManager/app/src/test/java/com/example/inventorymanager). The overall behavior of the application has been verified through [Android UI tests](https://github.com/CMPUT301F23T20/JavaJeniuses/tree/main/InventoryManager/app/src/androidTest/java/com/example/inventorymanager).
+Functionality that does not rely on the Android ecosystem has been validated through [unit tests](https://github.com/CMPUT301F23T20/JavaJeniuses/tree/main/InventoryManager/app/src/test/java/com/example/inventorymanager). The overall behavior of the application has been verified through [Android UI tests](https://github.com/CMPUT301F23T20/JavaJeniuses/tree/main/InventoryManager/app/src/androidTest/java/com/example/inventorymanager). All UI tests were made and ran on the Pixel 6 with an API level of 34.
 
 ### Object-Oriented Design
 
