@@ -37,12 +37,12 @@ November 22, 2023
 
 | Member | New Task |
 | ----------- | ----------- |
-| Isaac Joffe |  |
-| Tyler Hoekstra |  |
-| Tomasz Ayobahan |  |
-| Kareem Assaf |  |
-| Sumaiya Salsabil |  |
-| David Onchuru |  |
+| Isaac Joffe | Scanning |
+| Tyler Hoekstra | Scanning |
+| Tomasz Ayobahan | Tags |
+| Kareem Assaf | Photos |
+| Sumaiya Salsabil | Tags |
+| David Onchuru | Photos |
 
 ***
 **Action Items**
