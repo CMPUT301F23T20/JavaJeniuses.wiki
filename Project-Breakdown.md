@@ -1,8 +1,8 @@
-***
-Part 4
+
+# Part 4
 
 ***
-*** Part 3
+# Part 3
 The following outlines where to find each of the submission deliverables for Project Part 3.
 
 ### Addressing Feedback
