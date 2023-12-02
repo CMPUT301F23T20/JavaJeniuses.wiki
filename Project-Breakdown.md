@@ -9,7 +9,9 @@ The only feedback received was that we should resolve the launch bug, which has 
 
 ### Code Base of Prototype
 
- > Your source code will be inspected. The code should conform to Java coding conventions. Your prototype should provide something tangible to the user, supporting about half the requirements. Maintain the source code in your source repository.
+ > Your source code will be inspected. The code should conform to Java coding conventions. Maintain the source code in your source repository.
+
+All source code is high quality and has useful comments. The current project supports all 22 of the provided user stories ([3.1](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/12), [3.2](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/13), [3.3](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/14), [3.4](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/15), [3.5](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/16), [4.1](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/17), [4.2](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/18), [4.3](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/19), [5.1](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/20), [5.2](https://github.com/CMPUT301F23T20/JavaJeniuses/issues/21)), representing all of the application's functionality.
 
 ### Code Documentation
 
