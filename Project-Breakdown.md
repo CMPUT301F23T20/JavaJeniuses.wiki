@@ -17,6 +17,8 @@ All source code is high quality and has useful comments. The current project sup
 
  > For each source file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your model classes and their public methods (at least).
 
+Each and every class and method in our source code has a [JavaDoc](https://github.com/CMPUT301F23T20/JavaJeniuses/tree/main/InventoryManager/javadocs). Since there is only one class per file, this leading JavaDoc outlines the purpose of the file within the application.
+
 ### Test Cases
 
  > Write runnable tests for your model and control classes. Provide intent tests for the requirements you have done. Deliver the test code to your source repository. If you have test data files, also include those. Test data should be realistic.
@@ -29,6 +31,8 @@ All source code is high quality and has useful comments. The current project sup
 
  > Update the requirements as appropriate. Note which user stories are done at this checkpoint.
 
+We have been keeping track of user stories and other tasks in our [GitHub Project page](https://github.com/orgs/CMPUT301F23T20/projects/2/views/1).
+
 ### User Interface Mockups and Storyboard
 
  > Update these diagrams as appropriate.
@@ -36,6 +40,8 @@ All source code is high quality and has useful comments. The current project sup
 ### Sprint Planning and Reviews
 
  > Maintain a record of what user stories are planned for each weekly sprint at its start, including who is to work on them. For each intermediate week, in the lab, have a sprint review with your TA mentor and all team members present to review the completed user stories.
+We have been meeting twice per week and [keeping a record](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Meeting-Minutes) of attendance, discussion topics, and decisions made. We have interacted with the laboratory TA to receive feedback and demonstrate initial prototypes.
+
 
 ### Demonstration
 
@@ -44,6 +50,8 @@ All source code is high quality and has useful comments. The current project sup
 ### Tool Use
 
  > Regular and consistent use of GitHub by all team members to share files for the project deliverables, to effectively track issues, and to manage tasks.
+
+All team members have been actively [contributing](https://github.com/CMPUT301F23T20/JavaJeniuses/graphs/contributors) to our repository. We have all made commits and have been using many features of GitHub, including pull requests, code reviews, branching and merging, issues, projects, milestones, and more.
 
 ***
 # Part 3
