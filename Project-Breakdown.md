@@ -40,6 +40,7 @@ We have been keeping track of user stories and other tasks in our [GitHub Projec
 ### Sprint Planning and Reviews
 
  > Maintain a record of what user stories are planned for each weekly sprint at its start, including who is to work on them. For each intermediate week, in the lab, have a sprint review with your TA mentor and all team members present to review the completed user stories.
+
 We have been meeting twice per week and [keeping a record](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Meeting-Minutes) of attendance, discussion topics, and decisions made. We have interacted with the laboratory TA to receive feedback and demonstrate initial prototypes.
 
 
