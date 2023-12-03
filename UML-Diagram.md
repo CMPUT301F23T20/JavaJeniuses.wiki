@@ -16,6 +16,10 @@ Adapter Pattern
 
 * The class
 
+Proxy Pattern
+
+* The `ItemViewModel()` and `TagViewModel()` classes also support the proxy design pattern because they track local copies of the database for speed. They still operate on the database, but many functions also use a local copy that is in sync with the database so that the application can run faster and better.
+
 ***
 # Project Part 3
 
