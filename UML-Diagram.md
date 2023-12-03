@@ -2,7 +2,7 @@
 
 The following UML class diagram outlines our final application design.
 
-
+![Inventory Mangager App UML Diagram (3)](https://github.com/CMPUT301F23T20/JavaJeniuses/assets/90410161/8590491e-5e16-4e1b-801d-eee5468e49af)
 
 ***
 ### Project Part 3
