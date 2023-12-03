@@ -8,10 +8,13 @@ The following UML class diagram outlines our final application design.
 
 ### Design Patterns
 
-We utilized several design patterns in our solution, including the following:
+Singleton Pattern
 
-* Singleton Pattern: The `ItemViewModel()` and `TagViewModel()` classes are essentially singleton classes because of their use of statc variables. This allows
-* Adapter Pattern: The class
+* The `ItemViewModel()` and `TagViewModel()` classes are essentially singleton classes because of their use of statc variables. This allows
+
+Adapter Pattern
+
+* The class
 
 ***
 # Project Part 3
