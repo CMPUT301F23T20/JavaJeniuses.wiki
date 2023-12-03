@@ -20,6 +20,10 @@ Proxy Pattern
 
 * The `ItemViewModel()` and `TagViewModel()` classes also support the proxy design pattern because they track local copies of the database for speed. They still operate on the database, but many functions also use a local copy that is in sync with the database so that the application can run faster and better.
 
+Observer Pattern
+
+* The `ItemViewModel()` and `TagViewModel()` classes also relate to the observer design pattern because the updates in their `LiveData()1 objects trigger listeners to update the UI appropriately. This is how the list of all tags and the list of all items are displayed dynamically.
+
 ***
 # Project Part 3
 
