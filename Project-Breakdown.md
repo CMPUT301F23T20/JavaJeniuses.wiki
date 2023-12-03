@@ -29,6 +29,8 @@ Functionality that does not rely on the Android ecosystem has been validated thr
 
  > Update your object-oriented design using a UML class diagram (or diagrams), including details on key attributes and methods. Add notes as appropriate to clarify. Include notes on the use of design patterns among the classes.
 
+[UML diagrams](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/UML-Diagram) documenting our object-oriented design are available.
+
 ### Product Backlog
 
  > Update the requirements as appropriate. Note which user stories are done at this checkpoint.
