@@ -2,7 +2,7 @@
 
 The following CRC cards outline our final high-level application design.
 
-
+![CMPUT301 Project - GUI (1)](https://github.com/CMPUT301F23T20/JavaJeniuses/assets/90410161/5cfadb23-e3de-410f-9ab3-b649681ff944)
 
 ***
 ### Project Part 3
