@@ -8,6 +8,8 @@ The following UML class diagram outlines our final application design.
 
 ### Design Patterns
 
+We used many design and architectural patterns in our solution. The app architecture is based off of Android best practices, using `Fragment`s to make mst of the application's features while using `ViewModel`s for handling data storage and interaction.
+
 * Singleton Pattern
    * The `ItemViewModel()` and `TagViewModel()` classes are essentially singleton classes because of their use of static variables. This allows one standard connection to the database to be made so that all parts of the application use the same global data (all parts of the application are then synchronized). Similarly, Android enforces that only instantiation of a `Fragment()` class can exist at once.
 * Proxy Pattern
