@@ -6,6 +6,7 @@ The following UI storyboard mockups outline our revised application interface de
 
 Alternatively, the PDF formats of the [full user interface](https://github.com/CMPUT301F23T20/JavaJeniuses/files/13537960/CMPUT301.Project.-.GUI.pdf) and [each individual screen](https://github.com/CMPUT301F23T20/JavaJeniuses/files/13537963/CMPUT301.Project.-.GUI.2.pdf) may be viewed.
 
+***
 ### Project Part 3
 
 The following UI storyboard mockups outline our revised application interface design in lossless PNG format..
@@ -14,7 +15,8 @@ The following UI storyboard mockups outline our revised application interface de
 
 Alternatively, the PDF formats of the [full user interface](https://github.com/CMPUT301F23T20/JavaJeniuses/files/13311243/CMPUT301.Project.-.GUI.pdf) and [each individual screen](https://github.com/CMPUT301F23T20/JavaJeniuses/files/13311211/CMPUT301.Project.-.GUI.1.pdf) may be viewed.
 
-## Project Part 2
+***
+### Project Part 2
 
 The following UI storyboard mockups outline our initial application interface design in lossless PNG format.
 
