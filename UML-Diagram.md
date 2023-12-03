@@ -10,7 +10,7 @@ The following UML class diagram outlines our final application design.
 
 Singleton Pattern
 
-* The `ItemViewModel()` and `TagViewModel()` classes are essentially singleton classes because of their use of statc variables. This allows
+* The `ItemViewModel()` and `TagViewModel()` classes are essentially singleton classes because of their use of static variables. This allows one standard connection to the database to be made so that all parts of the application use the same global data (all parts of the application are then synchronized).
 
 Adapter Pattern
 
