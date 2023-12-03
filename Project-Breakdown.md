@@ -23,6 +23,8 @@ Each and every class and method in our source code has a [JavaDoc](https://githu
 
  > Write runnable tests for your model and control classes. Provide intent tests for the requirements you have done. Deliver the test code to your source repository. If you have test data files, also include those. Test data should be realistic.
 
+Functionality that does not rely on the Android ecosystem has been validated through [unit tests](https://github.com/CMPUT301F23T20/JavaJeniuses/tree/main/InventoryManager/app/src/test/java/com/example/inventorymanager). The overall behavior of the application has been verified through [Android UI tests](https://github.com/CMPUT301F23T20/JavaJeniuses/tree/main/InventoryManager/app/src/androidTest/java/com/example/inventorymanager). All UI tests were made and ran on the Pixel 6 with an API level of 34. Note that to run the UI tests utilizing photos, you must manually take a picture through Android's camera to save it to your gallery.
+
 ### Object-Oriented Design
 
  > Update your object-oriented design using a UML class diagram (or diagrams), including details on key attributes and methods. Add notes as appropriate to clarify. Include notes on the use of design patterns among the classes.
@@ -37,16 +39,19 @@ We have been keeping track of user stories and other tasks in our [GitHub Projec
 
  > Update these diagrams as appropriate.
 
+These diagrams have been updated. Both the original and revised versions of the [CRC Cards](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/CRC-Cards) and [UI Storyboards](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/UI-Storyboards) are available.
+
 ### Sprint Planning and Reviews
 
  > Maintain a record of what user stories are planned for each weekly sprint at its start, including who is to work on them. For each intermediate week, in the lab, have a sprint review with your TA mentor and all team members present to review the completed user stories.
 
 We have been meeting twice per week and [keeping a record](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Meeting-Minutes) of attendance, discussion topics, and decisions made. We have interacted with the laboratory TA to receive feedback and demonstrate initial prototypes.
 
-
 ### Demonstration
 
  > Present an engaging demo. The final prototype should show the usability of its user interface and the degree to which its functionality fulfills the user's needs. All team members must contribute to the demo.
+
+This will occur in the laboratory on December 6th.
 
 ### Tool Use
 
