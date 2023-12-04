@@ -60,7 +60,9 @@ We have been meeting twice per week and [keeping a record](https://github.com/CM
 
  > Present an engaging demo. The final prototype should show the usability of its user interface and the degree to which its functionality fulfills the user's needs. All team members must contribute to the demo.
 
-This will occur in the laboratory on December 6th.
+This will occur in the laboratory on December 6th. A sample demo video is included below.
+
+https://github.com/CMPUT301F23T20/JavaJeniuses/assets/90410161/040a60eb-9deb-4407-afbf-a88f50a20811
 
 ### Tool Use
 
