@@ -23,7 +23,14 @@ Each and every class and method in our source code has a [JavaDoc](https://githu
 
  > Write runnable tests for your model and control classes. Provide intent tests for the requirements you have done. Deliver the test code to your source repository. If you have test data files, also include those. Test data should be realistic.
 
-Functionality that does not rely on the Android ecosystem has been validated through [unit tests](https://github.com/CMPUT301F23T20/JavaJeniuses/tree/main/InventoryManager/app/src/test/java/com/example/inventorymanager). The overall behavior of the application has been verified through [Android UI tests](https://github.com/CMPUT301F23T20/JavaJeniuses/tree/main/InventoryManager/app/src/androidTest/java/com/example/inventorymanager). All UI tests were made and ran on the Pixel 6 with an API level of 34. Note that to run the UI tests utilizing photos, you must manually take a picture through Android's camera to save it to your gallery.
+Functionality that does not rely on the Android ecosystem has been validated through [unit tests](https://github.com/CMPUT301F23T20/JavaJeniuses/tree/main/InventoryManager/app/src/test/java/com/example/inventorymanager). The overall behavior of the application has been verified through [Android UI tests](https://github.com/CMPUT301F23T20/JavaJeniuses/tree/main/InventoryManager/app/src/androidTest/java/com/example/inventorymanager). All UI tests were made and ran on the Pixel 6 with an API level of 34. Note that to run the UI tests utilizing photos, you must manually take a picture through Android's camera to save it to your gallery. All tests pass.
+
+![Screenshot 2023-12-03 202719](https://github.com/CMPUT301F23T20/JavaJeniuses/assets/90410161/3a1432c2-20b5-4ce6-934b-29d89d8c78a6)
+![Screenshot 2023-12-02 160711](https://github.com/CMPUT301F23T20/JavaJeniuses/assets/90410161/0f5239b0-f2c0-4183-8505-e4c1737d2023)
+![Screenshot 2023-12-02 141811](https://github.com/CMPUT301F23T20/JavaJeniuses/assets/90410161/09ab395a-d350-472b-af47-74bd18c9c0b8)
+![Screenshot 2023-12-02 144851](https://github.com/CMPUT301F23T20/JavaJeniuses/assets/90410161/dee1981c-0765-4cc3-9f9f-c9bdc7d123ab)
+![Screenshot 2023-12-02 113830](https://github.com/CMPUT301F23T20/JavaJeniuses/assets/90410161/a9ba90eb-1be7-4c5f-aede-c7939bc31c93)
+![Screenshot 2023-12-03 083246](https://github.com/CMPUT301F23T20/JavaJeniuses/assets/90410161/b59d7c07-248f-4510-af3a-40e0dcec961c)
 
 ### Object-Oriented Design
 
